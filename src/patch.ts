@@ -38,25 +38,31 @@ export function patch (
   }
 
   // Get the first child of the parent
-  const el = parent.firstChild as Node;
+  const el = parent.firstChild as HTMLElement;
 
-  // Only update props if el is an HTMLElement
-  if (el && el.nodeType === Node.ELEMENT_NODE) {
-    const htmlEl = el as HTMLElement;
-    // update props.
-    for (const [key, value] of Object.entries(newNode.props ?? {})) {
-      // If the property is not a function, set the attribute
-      htmlEl.setAttribute(key, value);
-    }
+  // // Only update props if el is an HTMLElement
+  // if (el && el.nodeType === Node.ELEMENT_NODE) {
+  //   const htmlEl = el as HTMLElement;
+  //   // update props.
+  //   for (const [key, value] of Object.entries(newNode.props ?? {})) {
+  //     // If the property is not a function, set the attribute
+  //     htmlEl.setAttribute(key, value);
+  //   }
+  // }
+
+  // Children (basic: re-render all)
+  el.innerHTML = "";
+
+  for (const child of newNode.children ?? []) {
+    el.appendChild(createElement(child));
   }
 
-  // Patch the children - only if el is an HTMLElement
-  if (el && el.nodeType === Node.ELEMENT_NODE) {
-    patchChildren(el as HTMLElement, oldNode.children, newNode.children)
-  }
+  return newNode;
+  // // Patch the children - only if el is an HTMLElement
+  // if (el && el.nodeType === Node.ELEMENT_NODE) {
+  //   patchChildren(el as HTMLElement, oldNode.children, newNode.children)
+  // }
 
-  // Return the new node
-  return newNode
 }
 
 function patchChildren(parentEl: HTMLElement, oldChildren: Array<VNode | string> = [], newChildren: Array<VNode | string> = []) {
