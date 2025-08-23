@@ -421,7 +421,9 @@ This roadmap outlines planned features and enhancements for the Flexi framework.
 ### Progress Tracking
 
 **Current Status**: 🟡 In Progress (Core features implemented)
+
 **Next Milestone**: Template Engine and Component System
+
 **Estimated Completion**: Q3 2025
 
 ---
