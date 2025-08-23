@@ -256,6 +256,176 @@ h("div", {}, [h("span", {}, ["World"])])
 // - Different text content → Update textContent
 ```
 
+## 🗺️ Roadmap
+
+This roadmap outlines planned features and enhancements for the Flexi framework. Each item represents a learning opportunity to understand how modern frameworks work.
+
+### Core Framework Enhancements
+
+#### Reactivity System
+- [x] Basic reactive objects with Proxy
+- [x] Dependency tracking with Simple Map and Set
+- [x] Autorun effects
+- [ ] **Computed Properties**: Derived state that automatically updates
+- [ ] **Watchers**: React to specific state changes
+- [ ] **Reactive Arrays**: Special handling for array mutations
+- [ ] **Deep Reactivity**: Nested object reactivity
+- [ ] **Reactive Maps and Sets**: Collection reactivity
+
+#### Virtual DOM Improvements
+- [x] Basic VNode structure
+- [x] Hyperscript function (h)
+- [ ] **Fragment Support**: Multiple root elements
+- [ ] **Portal Support**: Render outside component tree
+- [ ] **Suspense**: Async component loading
+- [ ] **Error Boundaries**: Error handling components
+
+#### Diffing and Patching
+- [x] Basic tree diffing
+- [ ] **Keyed Lists**: Optimized list rendering
+- [ ] **Component Diffing**: Smart component updates
+- [ ] **Batch Updates**: Reduce DOM operations
+- [ ] **Async Rendering**: Non-blocking updates
+
+### Template Engine
+
+#### Template Compilation
+- [ ] **Template Parser**: Parse HTML-like templates
+- [ ] **AST Generation**: Abstract Syntax Tree for templates
+- [ ] **Code Generation**: Convert templates to render functions
+- [ ] **Directive Support**: f-if, f-for, f-model, etc.
+
+#### Template Features
+- [ ] **Conditional Rendering**: `f-if` and `f-else`
+- [ ] **List Rendering**: `f-for` with keys
+- [ ] **Two-way Binding**: `f-model` for forms
+- [ ] **Event Handling**: `@click`, `@input`, etc.
+- [ ] **Class and Style Binding**: Dynamic styling
+- [ ] **Slot System**: Content projection
+
+### Component System
+
+#### Component Architecture
+- [ ] **Component Definition**: Reusable component structure
+- [ ] **Props System**: Parent-child communication
+- [ ] **Emit System**: Child-parent communication
+- [ ] **Component Lifecycle**: mounted, updated, unmounted
+- [ ] **Component Registration**: Global and local components
+
+#### Advanced Components
+- [ ] **Higher-Order Components**: Component composition
+- [ ] **Render Props**: Function as children pattern
+- [ ] **Context API**: Cross-component state sharing
+- [ ] **Provider Pattern**: Dependency injection
+
+### State Management
+
+#### Local State
+- [x] Reactive state objects
+- [ ] **State Composition**: Combining multiple state sources
+- [ ] **State Persistence**: LocalStorage integration
+- [ ] **State Validation**: Schema validation
+
+#### Global State
+- [ ] **Store Pattern**: Centralized state management
+- [ ] **Actions and Mutations**: Predictable state changes
+- [ ] **State Subscriptions**: React to global changes
+- [ ] **State DevTools**: Debugging and time-travel
+
+### Performance Optimizations
+
+#### Rendering Optimizations
+- [ ] **Memoization**: Prevent unnecessary re-renders
+- [ ] **Lazy Loading**: Code splitting and dynamic imports
+- [ ] **Virtual Scrolling**: Large list optimization
+- [ ] **Tree Shaking**: Remove unused code
+
+#### Memory Management
+- [ ] **Garbage Collection**: Proper cleanup of effects
+- [ ] **Memory Leak Prevention**: Component cleanup
+- [ ] **Weak References**: Prevent memory leaks
+
+### Developer Experience
+
+#### Development Tools
+- [ ] **Hot Module Replacement**: Fast development cycles
+- [ ] **Source Maps**: Debug original code
+- [ ] **Error Overlay**: Better error reporting
+- [ ] **Performance Profiling**: Identify bottlenecks
+
+#### Debugging
+- [ ] **Reactivity Inspector**: Visualize dependency graph
+- [ ] **VDOM Inspector**: Examine virtual DOM structure
+- [ ] **State Inspector**: Monitor state changes
+- [ ] **Timeline**: Track render cycles
+
+### Build System
+
+#### Bundling
+- [ ] **Module Bundler**: Rollup/Vite integration
+- [ ] **Tree Shaking**: Remove dead code
+- [ ] **Code Splitting**: Dynamic imports
+- [ ] **Asset Optimization**: CSS, images, fonts
+
+#### Build Features
+- [ ] **TypeScript Support**: Full type safety
+- [ ] **JSX Support**: Alternative to hyperscript
+- [ ] **CSS-in-JS**: Scoped styles
+- [ ] **Static Analysis**: Linting and formatting
+
+### Testing Framework
+
+#### Unit Testing
+- [ ] **Component Testing**: Test individual components
+- [ ] **Reactivity Testing**: Test reactive behavior
+- [ ] **VDOM Testing**: Test virtual DOM operations
+- [ ] **Mock System**: Mock dependencies
+
+#### Integration Testing
+- [ ] **End-to-End Testing**: Full application testing
+- [ ] **Visual Regression**: UI consistency testing
+- [ ] **Performance Testing**: Benchmark rendering
+
+### Documentation and Examples
+
+#### Learning Materials
+- [ ] **Interactive Tutorials**: Step-by-step guides
+- [ ] **Code Sandbox**: Online playground
+- [ ] **Video Tutorials**: Visual learning
+- [ ] **Best Practices**: Framework conventions
+
+#### Example Applications
+- [ ] **Todo App**: Basic CRUD operations
+- [ ] **Shopping Cart**: State management
+- [ ] **Real-time Chat**: WebSocket integration
+- [ ] **Dashboard**: Complex UI patterns
+- [ ] **Game**: Interactive applications
+
+### Ecosystem
+
+#### Plugins and Extensions
+- [ ] **Plugin System**: Extensible architecture
+- [ ] **Router**: Client-side routing
+- [ ] **HTTP Client**: API integration
+- [ ] **Form Validation**: Input validation
+- [ ] **Animation**: Transition system
+
+#### Community
+- [ ] **Package Registry**: Share components
+- [ ] **Template Gallery**: Pre-built templates
+- [ ] **Community Examples**: User contributions
+- [ ] **Documentation Site**: Comprehensive docs
+
+---
+
+### Progress Tracking
+
+**Current Status**: 🟡 In Progress (Core features implemented)
+**Next Milestone**: Template Engine and Component System
+**Estimated Completion**: Q3 2025
+
+---
+
 ## 🎓 Learning Resources
 
 To better understand the concepts implemented here:
