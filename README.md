@@ -53,7 +53,7 @@ The reactivity system is the heart of modern frameworks. It automatically tracks
 
 #### Key Concepts:
 - **Reactive Objects**: Wrapped with `Proxy` to intercept property access
-- **Dependency Tracking**: Uses `WeakMap` and `Set` to track which effects depend on which properties
+- **Dependency Tracking**: Uses `Map` and `Set` to track which effects depend on which properties
 - **Effect System**: `autorun` function that automatically re-executes when dependencies change
 
 ```typescript
