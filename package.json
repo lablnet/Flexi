@@ -14,6 +14,6 @@
     "license": "ISC",
     "devDependencies": {
         "typescript": "^5.9.2",
-        "vite": "^6.4.2"
+        "vite": "^6.4.3"
     }
 }
